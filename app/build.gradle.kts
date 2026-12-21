@@ -86,6 +86,9 @@ dependencies {
     implementation(libs.media3.exoplayer.dash)
     implementation(libs.media3.ui.compose)
     implementation(libs.media3.session)
+    // Guava kommt transitiv über media3 (33.3.1-android). GHSA-xxph-c9ww-hj94 ist erst ab
+    // 33.7.2-android behoben; die Version hier erzwingen, bis media3 selbst nachzieht.
+    implementation(libs.guava)
     implementation(libs.coil.compose)
     implementation(libs.coil.okhttp)
 }
